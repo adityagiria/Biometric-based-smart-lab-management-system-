@@ -1,0 +1,24 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="120" fill="url(#bg)"/>
+  <path d="M256 120C221.6 120 195.2 146.4 195.2 180.8V218.4C195.2 248.8 211.2 275.2 236.8 287.2V311.2C236.8 334.4 254.4 352 277.6 352H281.6C304.8 352 322.4 334.4 322.4 311.2V287.2C348 275.2 364 248.8 364 218.4V180.8C364 146.4 337.6 120 303.2 120H256Z" fill="white" fill-opacity="0.95"/>
+  <path d="M240 180C240 156.8 258.4 138.4 281.6 138.4H291.2C314.4 138.4 332.8 156.8 332.8 180V194.4C332.8 217.6 314.4 236 291.2 236H281.6C258.4 236 240 217.6 240 194.4V180Z" fill="url(#finger)"/>
+  <path d="M214.4 228.8C198.4 242.4 188.8 263.2 188.8 286.4V319.2C188.8 357.6 218.4 387.2 256.8 387.2H278.4C316.8 387.2 346.4 357.6 346.4 319.2V286.4C346.4 263.2 336.8 242.4 320.8 228.8" stroke="white" stroke-width="20" stroke-linecap="round"/>
+  <path d="M272.8 236.8V402.4" stroke="white" stroke-width="18" stroke-linecap="round"/>
+  <path d="M224 252.8C224 252.8 217.6 290.4 216 322.4" stroke="white" stroke-width="16" stroke-linecap="round"/>
+  <path d="M288 252.8C288 252.8 293.6 291.2 296 323.2" stroke="white" stroke-width="16" stroke-linecap="round"/>
+  <path d="M172 188.8C172 188.8 146.4 226.4 140.8 260.8" stroke="white" stroke-width="18" stroke-linecap="round"/>
+  <path d="M340 188.8C340 188.8 365.6 226.4 371.2 260.8" stroke="white" stroke-width="18" stroke-linecap="round"/>
+  <path d="M178.4 332.8C178.4 332.8 160.8 364 144.8 386.4" stroke="white" stroke-width="16" stroke-linecap="round"/>
+  <path d="M334.4 332.8C334.4 332.8 352 364 368 386.4" stroke="white" stroke-width="16" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="bg" x1="80" y1="80" x2="432" y2="432" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1D4ED8"/>
+      <stop offset="0.5" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="finger" x1="240" y1="138.4" x2="332.8" y2="236" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E0E7FF"/>
+      <stop offset="1" stop-color="#A5B4FC"/>
+    </linearGradient>
+  </defs>
+</svg>
